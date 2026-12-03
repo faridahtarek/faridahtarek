@@ -51,50 +51,22 @@ say hi → [linkedin](https://linkedin.com/in/faridahtarek) · [email](mailto:fa
 - Operations management: forecasting, capacity and aggregate planning
 - Digital marketing analytics and SEO
 
-## Featured Projects
-
-### [Nawara](https://github.com/faridahtarek/ica) | Student Career Platform
-
-A student platform built around the daily challenges students face when looking for internships. It offers a calm, uncluttered interface for managing job applications and a CV analysis tool that helps students strengthen their CVs before applying.
-
-**Key Features**:
-- Job application management in one simple, distraction-free place
-- CV analysis tool with feedback to help students land internships
-
-
-**Tech**: HTML, CSS, JavaScript
-
-### [Ayn](https://github.com/faridahtarek/ayn) | Drip Irrigation Funding Platform *(In Active Development)*
-**Connecting companies with small Egyptian farmers to fund the switch to drip irrigation**
-
-Most small farmers in Egypt can't afford a drip irrigation kit up front, while companies need real, verifiable sustainability projects to report. Ayn connects the two: a cooperative officer registers a farm with an installer's quote, a company funds the kit and sets a reward for the farmer, and once the installation is proven and confirmed, the reward is released. The farmer gets the kit with no debt, and the company gets a farm-by-farm record for its sustainability report.
-
-**Key Features**:
-- Role-based accounts for cooperative officers and companies
-- Farm registration and management by officers
-- Companies browse, filter and fund farms waiting for a kit
-- Proof-of-installation upload and company review (confirm or reject)
-- Company dashboard tracking funded farms and total feddans switched to drip
-
-**Architecture**:
-- **Frontend**: React
-- **Backend**: Node.js / Express REST API
-- **Database**: MongoDB with Mongoose
-- **Auth**: JWT login with hashed passwords
-
-### [AWS Cloud Portfolio](https://github.com/faridahtarek/BI_CloudProject) | Cloud Computing Project
-**Full-stack profile management app built for deployment on AWS**
-
-A team project for my cloud computing course: a web app where users manage profiles with image uploads, designed around a full AWS architecture, from networking and permissions through to storage, compute and monitoring.
-
-**Cloud Architecture**:
-- **Networking**: VPC with a public subnet, Internet Gateway and Security Groups
-- **Security**: IAM role attached to the EC2 instance (instance profile, no access keys)
-- **Storage**: Amazon S3 for uploaded images; DynamoDB / RDS for profile data
-- **Compute**: Amazon EC2 running Amazon Linux 2023
-- **Monitoring**: CloudWatch logging for the server
-
-**Tech**: React, TypeScript, Node.js / Express, Vite, Tailwind CSS, AWS
+## projects
+ 
+**[ayn](https://github.com/faridahtarek/ayn)** (in progress)
+companies fund drip irrigation kits for small egyptian farmers. a cooperative officer registers the farm, a company pays for the kit, and the farmer gets a reward once the installation is confirmed. companies get a record they can use for sustainability reporting.
+ 
+`react` `express` `mongodb` `jwt`
+ 
+**[nawara](https://github.com/faridahtarek/ica)**
+internship tracker for students with a CV feedback tool. shown at GIU's first student poster conference.
+ 
+`html` `css` `javascript`
+ 
+**[aws cloud portfolio](https://github.com/faridahtarek/BI_CloudProject)**
+team project for cloud computing. a profile manager with image uploads, deployed on AWS (EC2, S3, VPC, IAM, CloudWatch).
+ 
+`react` `typescript` `express` `tailwind` `aws`
 
 ## GitHub Stats
 
