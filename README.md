@@ -1,11 +1,10 @@
 # Hey, I'm Faridah
 
-## Business Informatics Student | Data Analytics · Full-Stack Development · Cloud
+business informatics student at GIU in cairo. i like working somewhere between data and code: making sense of numbers, and building web apps that fix real problems.
 
-I'm a Business Informatics student at the **German International University (GIU)** in Cairo. My work sits between **data and software**: I analyse data to support business decisions, and I build full-stack web apps that solve practical, everyday problems.
+right now i'm working on **[ayn](https://github.com/faridahtarek/ayn)**, a MERN app that helps small egyptian farmers switch to drip irrigation, with companies chipping in toward their sustainability goals.
 
-**Currently**: Bringing **Ayn** to life, a full-stack MERN platform that helps small Egyptian farmers switch to drip irrigation, funded by companies working toward their sustainability goals, while sharpening my skills in data analytics, cloud computing and applied econometrics.
-
+say hi → [linkedin](https://linkedin.com/in/faridahtarek) · [email](mailto:faridah.othman@student.giu-uni.de)
 ## Technical Stack
 
 ### Data & Analytics
@@ -101,10 +100,6 @@ A team project for my cloud computing course: a web app where users manage profi
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=faridahtarek&theme=radical)](https://git.io/streak-stats)
 
-## Let's Connect!
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/faridahtarek)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faridah.othman@student.giu-uni.de)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faridahtarek)
 
 **Open to**: Internships in data analytics, business intelligence and digital transformation
