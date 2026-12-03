@@ -1,13 +1,14 @@
-# Hey, I'm Faridah
+# hey, i'm faridah
 
 business informatics student at GIU in cairo. i like working somewhere between data and code: making sense of numbers, and building web apps that fix real problems.
 
 right now i'm working on **[ayn](https://github.com/faridahtarek/ayn)**, a MERN app that helps small egyptian farmers switch to drip irrigation, with companies chipping in toward their sustainability goals.
 
 say hi → [linkedin](https://linkedin.com/in/faridahtarek) · [email](mailto:faridah.othman@student.giu-uni.de)
-## Technical Stack
 
-### Data & Analytics
+## technical Stack
+
+### data & analytics
 ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![R](https://img.shields.io/badge/-R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![RStudio](https://img.shields.io/badge/-RStudio-75AADB?style=for-the-badge&logo=rstudioide&logoColor=white)
@@ -16,7 +17,7 @@ say hi → [linkedin](https://linkedin.com/in/faridahtarek) · [email](mailto:fa
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Excel](https://img.shields.io/badge/-Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-### Web Development
+### web development
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
@@ -26,7 +27,7 @@ say hi → [linkedin](https://linkedin.com/in/faridahtarek) · [email](mailto:fa
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-### Cloud, Business & Tools
+### cloud, business & tools
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![SAP](https://img.shields.io/badge/-SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -50,29 +51,29 @@ team project for cloud computing. a profile manager with image uploads, deployed
  
 `react` `typescript` `express` `tailwind` `aws`
 
-## What I Work On
+## what I Work On
 
-**Data Analytics & Business Intelligence**
+**data analytics & business intelligence**
 - Building interactive Power BI dashboards that track KPIs and explain *why* numbers move
 - Data cleaning, modelling and transformation for analysis-ready datasets
 - Statistical analysis and applied econometrics in R
 - Financial ratio analysis and benchmarking
 
-**Web Development**
+**web development**
 - Full-stack MERN applications (React → Express API → MongoDB)
 - REST API design and user authentication flows
 - Clean, simple interfaces designed around real user needs
 
-**Business & Digital Transformation**
+**business & digital transformation**
 - Translating business problems into data and software solutions
 - Operations management: forecasting, capacity and aggregate planning
 - Digital marketing analytics and SEO
 
 
-## GitHub Stats
+## GitHub stats
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=faridahtarek&theme=radical)](https://git.io/streak-stats)
 
 
 
-**Open to**: Internships in data analytics, business intelligence and digital transformation
+**open to**: internships in data analytics, business intelligence and digital transformation
