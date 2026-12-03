@@ -51,7 +51,7 @@ team project for cloud computing. a profile manager with image uploads, deployed
  
 `react` `typescript` `express` `tailwind` `aws`
 
-## what I Work On
+## what i work on
 
 **data analytics & business intelligence**
 - Building interactive Power BI dashboards that track KPIs and explain *why* numbers move
