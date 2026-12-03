@@ -33,6 +33,23 @@ say hi → [linkedin](https://linkedin.com/in/faridahtarek) · [email](mailto:fa
 ![Google Analytics](https://img.shields.io/badge/-Google%20Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
 ![HubSpot](https://img.shields.io/badge/-HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
 
+## projects
+ 
+**[ayn](https://github.com/faridahtarek/ayn)** (in progress)
+companies fund drip irrigation kits for small egyptian farmers. a cooperative officer registers the farm, a company pays for the kit, and the farmer gets a reward once the installation is confirmed. companies get a record they can use for sustainability reporting.
+ 
+`react` `express` `mongodb` `jwt`
+ 
+**[nawara](https://github.com/faridahtarek/ica)**
+internship tracker for students with a CV feedback tool. shown at GIU's first student poster conference.
+ 
+`html` `css` `javascript`
+ 
+**[aws cloud portfolio](https://github.com/faridahtarek/BI_CloudProject)**
+team project for cloud computing. a profile manager with image uploads, deployed on AWS (EC2, S3, VPC, IAM, CloudWatch).
+ 
+`react` `typescript` `express` `tailwind` `aws`
+
 ## What I Work On
 
 **Data Analytics & Business Intelligence**
@@ -51,22 +68,6 @@ say hi → [linkedin](https://linkedin.com/in/faridahtarek) · [email](mailto:fa
 - Operations management: forecasting, capacity and aggregate planning
 - Digital marketing analytics and SEO
 
-## projects
- 
-**[ayn](https://github.com/faridahtarek/ayn)** (in progress)
-companies fund drip irrigation kits for small egyptian farmers. a cooperative officer registers the farm, a company pays for the kit, and the farmer gets a reward once the installation is confirmed. companies get a record they can use for sustainability reporting.
- 
-`react` `express` `mongodb` `jwt`
- 
-**[nawara](https://github.com/faridahtarek/ica)**
-internship tracker for students with a CV feedback tool. shown at GIU's first student poster conference.
- 
-`html` `css` `javascript`
- 
-**[aws cloud portfolio](https://github.com/faridahtarek/BI_CloudProject)**
-team project for cloud computing. a profile manager with image uploads, deployed on AWS (EC2, S3, VPC, IAM, CloudWatch).
- 
-`react` `typescript` `express` `tailwind` `aws`
 
 ## GitHub Stats
 
