@@ -51,23 +51,6 @@ team project for cloud computing. a profile manager with image uploads, deployed
  
 `react` `typescript` `express` `tailwind` `aws`
 
-## what i work on
-
-**data analytics & business intelligence**
-- Building interactive Power BI dashboards that track KPIs and explain *why* numbers move
-- Data cleaning, modelling and transformation for analysis-ready datasets
-- Statistical analysis and applied econometrics in R
-- Financial ratio analysis and benchmarking
-
-**web development**
-- Full-stack MERN applications (React → Express API → MongoDB)
-- REST API design and user authentication flows
-- Clean, simple interfaces designed around real user needs
-
-**business & digital transformation**
-- Translating business problems into data and software solutions
-- Operations management: forecasting, capacity and aggregate planning
-- Digital marketing analytics and SEO
 
 
 ## GitHub stats
